@@ -13,8 +13,8 @@ The exam focuses on repository initialization, branching, committing, merging, c
 ##Project Structure
 The reposiroty initially contains the following files: 
 
-- readme.md
-- Additional files may be added during the examination.
+- readme.md (main project documentation file)
+- Additional files may be added during the examination. (created during exam)
 
 Each file must be properly tracked using Git.
 
